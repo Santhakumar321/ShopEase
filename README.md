@@ -1,6 +1,6 @@
-# E-commerce-Website
+# ShopEase E-commerce-Website
 A responsive e-commerce storefront built with HTML, CSS, JavaScript and Bootstrap, featuring product browsing, category filtering, product details, shopping cart management, and demo user authentication.
-# E-Commerce Storefront
+# ShopEase Storefront
 
 A responsive e-commerce frontend application developed using HTML, CSS, JavaScript, and Bootstrap. The application provides an interactive shopping experience with product browsing, category-based filtering, product details, shopping cart management, and demo user authentication.
 
